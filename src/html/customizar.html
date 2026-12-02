@@ -5,13 +5,80 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Customizando...</title>
 
-    <link rel="stylesheet" href="../css/reset.css">
+    <!-- fontes -->
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Modak&family=Sarina&family=Sigmar&display=swap" rel="stylesheet">
+
+    <!-- fim fontes -->
+
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/customizar.css">
 
 </head>
 <body>
+    <main>
+        <header>
+            <button class="voltar"><a href="../../index.html" >X</a></button>
+        </header>
 
-    <a href="../../index.html">Voltar</a>
-    
+        <div class="conteudo_aba conteudo_ativo mostruario" id="conteudo_cores">
+            <div class="mostruario_jogador_x">
+                <span class="mostruario_letra">X</span>
+                <input type="color" class="mostruario_escolha_cor" id="escolha_cor_x" value="#2563eb">
+            </div>
+            <div class="mostruario_jogador_o">
+                <span class="mostruario_letra">O</span>
+                <input type="color" class="mostruario_escolha_cor" id="escolha_cor_o" value="#ef4444">
+            </div>
+        </div>
+
+        <div class="conteudo_aba" id="conteudo_fontes">
+            <div class="fontes">
+                <div class="carta_fonte" id="carta_1">
+                    <div>
+                        <h2 class="x">X</h2>
+                    </div>
+                    <div>
+                        <h2 class="o">O</h2>
+                    </div>
+                </div>
+
+                <button class="btn_fonte" id="anterior"><</button>
+                
+                <div class="carta_fonte" id="carta_2">
+                    <div>
+                        <h2 class="x">X</h2>
+                    </div>
+                    <div>
+                        <h2 class="o">O</h2>
+                    </div>
+                </div>
+
+                <button class="btn_fonte" id="proximo">></button>
+                
+                <div class="carta_fonte" id="carta_3">
+                    <div>
+                        <h2 class="x">X</h2>
+                    </div>
+                    <div>
+                        <h2 class="o">O</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="conteudo_aba" id="conteudo_fundos">
+
+        </div>
+
+        <nav class="navegacao_abas">
+            <button class="abas selecionado" id="cores">Cores</button>
+            <button class="abas" id="fontes">Fontes</button>
+            <button class="abas" id="fundos">Fundos</button>
+        </nav>
+    </main>
+    <script src="../js/customizar.js"></script>
 </body>
 </html>

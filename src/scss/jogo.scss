@@ -1,3 +1,6 @@
+@use 'variaveis';
+@use 'sass:list';
+
 body {
     background-image: url(../images/background.jpg);
     background-repeat: no-repeat;
@@ -40,7 +43,7 @@ header {
     
     border-radius: 50%;
     border: 3px solid black;
-    background-color: rgb(202, 32, 32);
+    background-color: variaveis.$vermelho_padrao;
 
 }
 
@@ -87,18 +90,14 @@ h1 {
 }
 
 .peca.X {
-    color: #2563eb;
-    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.55);
+    color: variaveis.$azul_padrao;
 }
 
 .peca.O {
-    color: #ef4444;
-    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.55)
+    color: variaveis.$vermelho_padrao;
 }
 
 .tabuleiro{
-
-
     display: flex;
     flex-wrap: wrap;
 
@@ -110,7 +109,6 @@ h1 {
     margin-top: 5%;
 
     box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
-
 }
 
 .espaco {
@@ -134,6 +132,7 @@ h1 {
 
     font-size: 88px;
     font-weight: bolder;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.55)
 }
 
 .time_jogando {
@@ -192,8 +191,8 @@ h1 {
     font-size: 48px;
     font-weight: bold;
 
-    background-color: rgb(25, 182, 25);
-    border: 12px solid rgba(15, 211, 15, 0.575);
+    background-color: list.nth(variaveis.$cores_vitoria, 4);
+    border: 12px solid list.nth(variaveis.$cores_vitoria, 2);
     border-radius: 24px;
 
     color: rgb(61, 65, 66);
@@ -202,31 +201,31 @@ h1 {
         cursor: pointer;
 
         color: white;
-        background-color: rgb(29, 182, 29);
-        border: 12px solid rgba(25, 145, 25, 0.575);
+        background-color: list.nth(variaveis.$cores_vitoria, 2);
+        border: 12px solid list.nth(variaveis.$cores_vitoria, 1);
         transition: 1s;
     }
 }
 
 
 .casa_vitoria_0 {
-    background-color: #1e6f50;
+    background-color: list.nth(variaveis.$cores_vitoria, 1);
 }
 
 .casa_vitoria_1 {
-    background-color: #1f8853;
+    background-color: list.nth(variaveis.$cores_vitoria, 2);
 }
 
 .casa_vitoria_2 {
-    background-color: #29a366;
+    background-color: list.nth(variaveis.$cores_vitoria, 3);
 }
 
 .casa_vitoria_3 {
-    background-color: #35b163;
+    background-color: list.nth(variaveis.$cores_vitoria, 4);
 }
 
 .casa_vitoria_4 {
-    background-color: #4ade80;
+    background-color: list.nth(variaveis.$cores_vitoria, 5);
 }
 
 .casa_velha_0 {

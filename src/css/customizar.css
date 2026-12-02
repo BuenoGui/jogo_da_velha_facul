@@ -1,0 +1,195 @@
+body {
+  background-image: url(../images/background.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Modak";
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+}
+header {
+  margin: 3vh 42px 0 42px;
+}
+header a {
+  text-decoration: none;
+  color: white;
+}
+
+.voltar {
+  text-decoration: none;
+  outline: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 64px;
+  height: 64px;
+  font-size: 54px;
+  font-weight: bold;
+  color: black;
+  border-radius: 50%;
+  border: 3px solid black;
+  background-color: #ef4444;
+}
+
+main {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.navegacao_abas {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2%;
+  width: 100%;
+  user-select: none;
+}
+
+.abas {
+  width: 150px;
+  height: 100px;
+  background-color: rgba(104, 167, 226, 0.966);
+  border: 3px solid rgba(18, 104, 161, 0.486);
+  font-size: 40px;
+}
+
+.abas:first-child {
+  border-radius: 50px 0 0 50px;
+}
+
+.abas:last-child {
+  border-radius: 0 50px 50px 0;
+}
+
+.selecionado {
+  background-color: rgba(82, 135, 185, 0.966);
+  border-color: rgba(14, 84, 131, 0.486);
+}
+
+.conteudo_aba {
+  display: none;
+}
+.conteudo_aba.conteudo_ativo {
+  display: block;
+}
+
+.mostruario {
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: flex-start;
+  align-self: center;
+  min-height: 50vh;
+  width: 50%;
+  padding-top: 3%;
+  padding-bottom: 3%;
+  background-color: rgba(161, 158, 194, 0.747);
+  border: 3px solid black;
+  border-radius: 30px;
+}
+.mostruario.conteudo_ativo {
+  display: flex;
+}
+.mostruario .mostruario_jogador_x, .mostruario .mostruario_jogador_o {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  min-height: 50vh;
+  width: 44%;
+}
+
+.mostruario_letra {
+  font-size: 220px;
+}
+
+.mostruario_jogador_x > .mostruario_letra {
+  color: #2563eb;
+}
+
+.mostruario_jogador_o > .mostruario_letra {
+  color: #ef4444;
+}
+
+.mostruario_escolha_cor {
+  width: 240px;
+  height: 120px;
+  padding: 0;
+  background-color: transparent;
+  border-width: 2px;
+  border-color: white;
+  border-radius: 60px;
+}
+
+input[type=color]::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+.mostruario_escolha_cor::-webkit-color-swatch {
+  border: none;
+  border-radius: 10px; /* um pouco menor que o border-radius de fora */
+}
+
+.fontes {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10%;
+  width: 100%;
+  height: 60vh;
+  overflow: hidden;
+  background-color: rgba(13, 37, 87, 0.8);
+}
+
+.btn_fonte {
+  height: 100%;
+  color: rgb(255, 255, 255);
+  font-size: 44px;
+  font-weight: 800;
+  background-color: transparent;
+  border: none;
+}
+.btn_fonte:hover {
+  cursor: pointer;
+}
+
+.carta_fonte {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  flex-shrink: 0;
+  width: 35%;
+  height: 95%;
+  font-size: 22vh;
+  background-color: white;
+  border-radius: 20px;
+}
+
+#carta_1 {
+  font-family: "Modak";
+}
+
+#carta_2 {
+  font-family: "Sarina";
+}
+
+#carta_3 {
+  font-family: "Sigmar";
+}
+
+.x {
+  color: #2563eb;
+}
+
+.o {
+  color: #ef4444;
+}
+
+/*# sourceMappingURL=customizar.css.map */
