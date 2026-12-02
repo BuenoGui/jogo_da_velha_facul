@@ -10,10 +10,10 @@ Site institucional sobre o **Quilombo Urbano Negra Visão** (Atibaia/SP), desenv
 ## Equipe
 
 | Integrante | Responsabilidade  |
-| Guilherme | Site Jogo da velha |
-| Leonardo  | Site Jogo da velha |
-| Valentine | Site Negra Visão   |
-| Nathalia  | Site Negra Visão   |
+| [Guilherme] | [Site Jogo da velha] |
+| [Leonardo]  | [Site Jogo da velha] |
+| [Valentine] | [Site Negra Visão]   |
+| [Nathalia]  | [Site Negra Visão]   |
 
 
 ## O que o projeto tem
