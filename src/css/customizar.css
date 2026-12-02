@@ -21,8 +21,6 @@ header a {
 }
 
 .voltar {
-  text-decoration: none;
-  outline: none;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -30,10 +28,10 @@ header a {
   height: 64px;
   font-size: 54px;
   font-weight: bold;
-  color: black;
   border-radius: 50%;
   border: 3px solid black;
   background-color: #ef4444;
+  box-shadow: 0 4px 8px 2px rgba(0, 0, 0, 0.4);
 }
 
 main {
@@ -69,7 +67,7 @@ main {
 
 .selecionado {
   background-color: rgba(82, 135, 185, 0.966);
-  border-color: rgba(14, 84, 131, 0.486);
+  border-color: black;
 }
 
 .conteudo_aba {

@@ -29,9 +29,6 @@ header {
 }
 
 .voltar {
-    text-decoration: none;
-    outline: none;
-
     display: flex;
     justify-content: center;
     align-items: center;
@@ -41,11 +38,11 @@ header {
 
     font-size: 54px;
     font-weight: bold;
-    color: black;
     
     border-radius: 50%;
     border: 3px solid black;
     background-color: variaveis.$vermelho_padrao;
+    box-shadow: 0 4px 8px 2px rgba(0, 0, 0, 0.4);
 }
 
 main {
@@ -87,7 +84,7 @@ main {
 
 .selecionado{
     background-color: rgba(82, 135, 185, 0.966);
-    border-color: rgba(14, 84, 131, 0.486);
+    border-color: black;
 }
 
 //formato padrão do conteúdo central
@@ -134,8 +131,6 @@ main {
 .mostruario_letra {
     font-size: 220px;
 }
-
-
 
 .mostruario_escolha_cor {
     width: 240px;
