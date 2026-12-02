@@ -4,8 +4,8 @@ Projeto semestral de **Introdução ao Desenvolvimento Web** (ADS - IFSP Bragan�
 
 Site institucional sobre o **Quilombo Urbano Negra Visão** (Atibaia/SP), desenvolvido para a curricularização da extensão, com uma aplicação em JavaScript integrada: um **Jogo da Velha**.
 
-- 🔗 **Site publicado (Netlify):** https://negra-visao.netlify.app/
-- 💻 **Repositório (GitHub):** https://github.com/valentinechastan/negra-visao/
+- 🔗 **Site publicado (Netlify):** https://jogo-da-velha-facul.netlify.app/
+- 💻 **Repositório (GitHub):** https://github.com/BuenoGui/jogo_da_velha_facul
 
 ## Equipe
 
