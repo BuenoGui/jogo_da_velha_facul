@@ -48,6 +48,12 @@ if(dados_placar_txt === null) {
     dados_placar = JSON.parse(dados_placar_txt)
 }
 
+let fonte_texto = localStorage.getItem('fonte')
+
+aplicar_customizacao_cor()
+aplicar_customizacao_bg()
+aplicar_customizacao_fonte()
+
 const placar_x = placar_obj.children[0]
 const placar_o = placar_obj.children[1]
 const placar_velha = placar_obj.children[2]
@@ -91,11 +97,6 @@ let ids_highligh = []
 let ids_highligh_num = 0
 
 let linhas_vitorias = 0
-
-// ao clicar em uma casa deixar ela selecionada com um "placeholder" da peça do time jogando
-// criar uma variavel para guardar o espaço selecionado
-// se outro espaço for clicado, tirar o place holder do espaço selecionado anteriormente 
-// caso a mesma casa seja clicada 2x, colocar a peça do time jogando e trocar de turno
 
 let vitoria = null
 
@@ -206,6 +207,8 @@ function colocar_peca(espaco_clicado) {
 
         // remove o vazio da div para não ficar trocando infinito
         espaco_clicado.classList.remove("vazio")
+
+        aplicar_customizacao_fonte()
 }
 
 function checar_horizontal(pecas) {
@@ -524,4 +527,50 @@ function limpar_tabuleiro() {
 function salvar_placar() {
     const placar_texto = JSON.stringify(dados_placar)
     localStorage.setItem('placar_pontos', placar_texto);
+}
+
+// customizações do localStorage
+
+function aplicar_customizacao_cor() {
+    const cores_texto = localStorage.getItem('cores_times')
+
+
+    // se não customizou, early return
+    if(cores_texto === null) {
+        return
+    }
+
+    const cores_salvas = JSON.parse(cores_texto)
+
+    document.documentElement.style.setProperty('--cor_x', cores_salvas.x)
+    document.documentElement.style.setProperty('--cor_o', cores_salvas.o)
+
+}
+
+function aplicar_customizacao_bg() {
+    const caminho_bg = localStorage.getItem('imagem_bg')
+
+    // se não customizou, early return
+    if(caminho_bg === null ) {
+        return
+    }
+
+    document.body.style.backgroundImage = `url(${caminho_bg})`
+
+}
+
+function aplicar_customizacao_fonte() {
+    const caminho_fonte = localStorage.getItem('fonte')
+    const pecas = document.querySelectorAll('.peca')
+
+    // se não customizou, early return
+    if(caminho_fonte === null ) {
+        return
+    }
+
+    pecas.forEach(peca => {
+        peca.style.fontFamily = localStorage.getItem('fonte')
+    });
+
+
 }

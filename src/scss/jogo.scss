@@ -87,14 +87,16 @@ h1 {
 .peca {
     font-size: calc(98%);
     font-weight: 900;
+
+    font-family: var(--fonte_pecas, list.nth(variaveis.$fonte_padrao, 2));
 }
 
 .peca.X {
-    color: variaveis.$azul_padrao;
+    color: var(--cor_x, variaveis.$azul_padrao);
 }
 
 .peca.O {
-    color: variaveis.$vermelho_padrao;
+    color: var(--cor_o, variaveis.$vermelho_padrao);
 }
 
 .tabuleiro{

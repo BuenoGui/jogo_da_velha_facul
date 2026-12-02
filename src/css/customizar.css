@@ -108,14 +108,6 @@ main {
   font-size: 220px;
 }
 
-.mostruario_jogador_x > .mostruario_letra {
-  color: #2563eb;
-}
-
-.mostruario_jogador_o > .mostruario_letra {
-  color: #ef4444;
-}
-
 .mostruario_escolha_cor {
   width: 240px;
   height: 120px;
@@ -177,11 +169,11 @@ input[type=color]::-webkit-color-swatch-wrapper {
 }
 
 #carta_2 {
-  font-family: "Sarina";
+  font-family: "Sigmar";
 }
 
 #carta_3 {
-  font-family: "Sigmar";
+  font-family: "Sarina";
 }
 
 .x {
@@ -190,6 +182,22 @@ input[type=color]::-webkit-color-swatch-wrapper {
 
 .o {
   color: #ef4444;
+}
+
+.backgrounds {
+  width: 100vw;
+  height: 68vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+#troca_background {
+  width: 20%;
+  height: 8%;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 600;
 }
 
 /*# sourceMappingURL=customizar.css.map */

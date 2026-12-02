@@ -26,11 +26,11 @@
         <div class="conteudo_aba conteudo_ativo mostruario" id="conteudo_cores">
             <div class="mostruario_jogador_x">
                 <span class="mostruario_letra">X</span>
-                <input type="color" class="mostruario_escolha_cor" id="escolha_cor_x" value="#2563eb">
+                <input type="color" class="mostruario_escolha_cor" id="escolha_cor_x">
             </div>
             <div class="mostruario_jogador_o">
                 <span class="mostruario_letra">O</span>
-                <input type="color" class="mostruario_escolha_cor" id="escolha_cor_o" value="#ef4444">
+                <input type="color" class="mostruario_escolha_cor" id="escolha_cor_o">
             </div>
         </div>
 
@@ -70,9 +70,15 @@
         </div>
 
         <div class="conteudo_aba" id="conteudo_fundos">
-
+            <div class="backgrounds">
+                <select id="troca_background" onchange="trocar_fundo(this.value), salvar_bg()" required>
+                    <option value="../images/background.jpg">Montanhas</option>
+                    <option value="../images/background_agua.jpg">Aquatico</option>
+                    <option value="../images/background_lua.jpg">Espacial</option>
+                </select>
+            </div>
         </div>
-
+            
         <nav class="navegacao_abas">
             <button class="abas selecionado" id="cores">Cores</button>
             <button class="abas" id="fontes">Fontes</button>

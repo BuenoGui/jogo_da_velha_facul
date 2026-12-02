@@ -135,13 +135,7 @@ main {
     font-size: 220px;
 }
 
-.mostruario_jogador_x > .mostruario_letra {
-    color: variaveis.$azul_padrao;
-}
 
-.mostruario_jogador_o > .mostruario_letra {
-    color: variaveis.$vermelho_padrao;
-}
 
 .mostruario_escolha_cor {
     width: 240px;
@@ -226,4 +220,23 @@ input[type="color"]::-webkit-color-swatch-wrapper {
 
 .o {
     color: variaveis.$vermelho_padrao
+}
+
+.backgrounds {
+    width: 100vw;
+    height: 68vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+
+}
+
+#troca_background {
+    width: 20%;
+    height: 8%;
+
+    text-align: center;
+    font-size: 20px;
+    font-weight: 600;
 }
