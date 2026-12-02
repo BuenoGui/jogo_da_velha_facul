@@ -9,13 +9,12 @@ Site institucional sobre o **Quilombo Urbano Negra Visão** (Atibaia/SP), desenv
 
 ## Equipe
 
-| Integrante | Responsabilidade |
-|---|---|
-| [PREENCHER: Nome 1 (líder)] | [PREENCHER: ex. estrutura HTML e CSS do site] |
-| [PREENCHER: Nome 2] | [PREENCHER: ex. lógica do jogo (vitória, velha, placar)] |
-| [PREENCHER: Nome 3] | [PREENCHER: ex. timer, localStorage e customização] |
-| [PREENCHER: Nome 4] | [PREENCHER: ex. JavaScript do site e integração] |
-| [PREENCHER: Nome 5] | [PREENCHER: ex. README, Netlify e apresentação] |
+| Integrante | Responsabilidade  |
+| Guilherme | Site Jogo da velha |
+| Leonardo  | Site Jogo da velha |
+| Valentine | Site Negra Visão   |
+| Nathalia  | Site Negra Visão   |
+
 
 ## O que o projeto tem
 
